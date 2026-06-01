@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+:root {
+  /* লাইট মোড কালার */
+  --background: #ffffff;
+  --foreground: #171717;
+  --card-bg: #f8fafc;
+}
+
+/* ডার্ক মোড সাপোর্ট */
+.dark {
+  --background: #080612; /* আপনার প্রিমিয়াম ডার্ক থিম কালার */
+  --foreground: #ededed;
+  --card-bg: #0d0a1b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* সব সেকশনের জন্য ডার্ক মোড কালার হ্যান্ডলিং */
+.dark section {
+  background-color: #080612;
+}
+
+.dark .card-bg {
+  background-color: var(--card-bg);
+}
